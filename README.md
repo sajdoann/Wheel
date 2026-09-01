@@ -1,4 +1,5 @@
 # Wheel Picker
+A bet with my colleague that I can make a wheel picker she wants under 1 hour:D I lost, but it was made under 2 hours:DD the main issue was the sound she wanted when the weel was stopping:D
 
 A lightweight, ad-free random picker wheel for names, raffles, classrooms, team games, and quick decisions.
 
